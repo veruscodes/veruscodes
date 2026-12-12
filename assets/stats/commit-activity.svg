@@ -28,11 +28,11 @@
   <g transform="translate(1160, 38)">
     <g transform="translate(-260, -2)">
       <circle cx="0" cy="0" r="4" fill="#008FFB"/>
-      <text x="12" y="4" fill="#94A3B8" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Total: <tspan fill="#F1F5F9" font-weight="700">2159</tspan></text>
+      <text x="12" y="4" fill="#94A3B8" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Total: <tspan fill="#F1F5F9" font-weight="700">2198</tspan></text>
     </g>
     <g transform="translate(-140, -2)">
       <circle cx="0" cy="0" r="4" fill="#00E396"/>
-      <text x="12" y="4" fill="#94A3B8" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Avg: <tspan fill="#F1F5F9" font-weight="700">31.3</tspan>/day</text>
+      <text x="12" y="4" fill="#94A3B8" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Avg: <tspan fill="#F1F5F9" font-weight="700">31.7</tspan>/day</text>
     </g>
   </g>
 
@@ -52,158 +52,158 @@
       <line x1="70" y1="95.0" x2="1150" y2="95.0" stroke="#21262d" stroke-dasharray="3 3"/>
       <text x="58" y="99.0" fill="#484f58" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="end">55</text>
     
-  <path d="M70 180.0909090909091 C76.2 175.7, 94.8 154.5, 107.24137931034483 153.9090909090909 C119.7 153.4, 132.1 173.0, 144.48275862068965 176.8181818181818 C156.9 180.6, 169.3 175.7, 181.72413793103448 176.8181818181818 C194.1 177.9, 206.6 186.1, 218.9655172413793 183.36363636363637 C231.4 180.6, 243.8 164.3, 256.2068965517241 160.45454545454544 C268.6 156.6, 281.0 157.7, 293.44827586206895 160.45454545454544 C305.9 163.2, 318.3 174.1, 330.6896551724138 176.8181818181818 C343.1 179.5, 355.5 176.8, 367.9310344827586 176.8181818181818 C380.3 176.8, 392.8 176.8, 405.17241379310343 176.8181818181818 C417.6 176.8, 430.0 177.9, 442.41379310344826 176.8181818181818 C454.8 175.7, 467.2 173.0, 479.6551724137931 170.27272727272728 C492.1 167.5, 504.5 162.1, 516.8965517241379 160.45454545454544 C529.3 158.8, 541.7 157.2, 554.1379310344828 160.45454545454544 C566.6 163.7, 579.0 176.8, 591.3793103448276 180.0909090909091 C603.8 183.4, 616.2 181.7, 628.6206896551724 180.0909090909091 C641.0 178.5, 653.4 170.8, 665.8620689655172 170.27272727272728 C678.3 169.7, 690.7 178.5, 703.1034482758621 176.8181818181818 C715.5 175.2, 727.9 173.5, 740.3448275862069 160.45454545454544 C752.8 147.4, 765.2 98.8, 777.5862068965517 98.27272727272728 C790.0 97.7, 802.4 144.6, 814.8275862068965 157.1818181818182 C827.2 169.7, 839.7 171.9, 852.0689655172414 173.54545454545456 C864.5 175.2, 876.9 164.8, 889.3103448275862 167 C901.7 169.2, 914.1 183.4, 926.551724137931 186.63636363636363 C939.0 189.9, 951.4 186.1, 963.7931034482758 186.63636363636363 C976.2 187.2, 988.6 193.2, 1001.0344827586207 189.9090909090909 C1013.4 186.6, 1025.9 166.5, 1038.2758620689656 167 C1050.7 167.5, 1063.1 194.8, 1075.5172413793102 193.1818181818182 C1087.9 191.5, 1100.3 149.5, 1112.7586206896551 157.1818181818182 C1125.2 164.8, 1143.8 225.4, 1150 239 L 1150.0 275 L 70.0 275 Z" fill="url(#apexArea)"/>
-  <path d="M70 180.0909090909091 C76.2 175.7, 94.8 154.5, 107.24137931034483 153.9090909090909 C119.7 153.4, 132.1 173.0, 144.48275862068965 176.8181818181818 C156.9 180.6, 169.3 175.7, 181.72413793103448 176.8181818181818 C194.1 177.9, 206.6 186.1, 218.9655172413793 183.36363636363637 C231.4 180.6, 243.8 164.3, 256.2068965517241 160.45454545454544 C268.6 156.6, 281.0 157.7, 293.44827586206895 160.45454545454544 C305.9 163.2, 318.3 174.1, 330.6896551724138 176.8181818181818 C343.1 179.5, 355.5 176.8, 367.9310344827586 176.8181818181818 C380.3 176.8, 392.8 176.8, 405.17241379310343 176.8181818181818 C417.6 176.8, 430.0 177.9, 442.41379310344826 176.8181818181818 C454.8 175.7, 467.2 173.0, 479.6551724137931 170.27272727272728 C492.1 167.5, 504.5 162.1, 516.8965517241379 160.45454545454544 C529.3 158.8, 541.7 157.2, 554.1379310344828 160.45454545454544 C566.6 163.7, 579.0 176.8, 591.3793103448276 180.0909090909091 C603.8 183.4, 616.2 181.7, 628.6206896551724 180.0909090909091 C641.0 178.5, 653.4 170.8, 665.8620689655172 170.27272727272728 C678.3 169.7, 690.7 178.5, 703.1034482758621 176.8181818181818 C715.5 175.2, 727.9 173.5, 740.3448275862069 160.45454545454544 C752.8 147.4, 765.2 98.8, 777.5862068965517 98.27272727272728 C790.0 97.7, 802.4 144.6, 814.8275862068965 157.1818181818182 C827.2 169.7, 839.7 171.9, 852.0689655172414 173.54545454545456 C864.5 175.2, 876.9 164.8, 889.3103448275862 167 C901.7 169.2, 914.1 183.4, 926.551724137931 186.63636363636363 C939.0 189.9, 951.4 186.1, 963.7931034482758 186.63636363636363 C976.2 187.2, 988.6 193.2, 1001.0344827586207 189.9090909090909 C1013.4 186.6, 1025.9 166.5, 1038.2758620689656 167 C1050.7 167.5, 1063.1 194.8, 1075.5172413793102 193.1818181818182 C1087.9 191.5, 1100.3 149.5, 1112.7586206896551 157.1818181818182 C1125.2 164.8, 1143.8 225.4, 1150 239" fill="none" stroke="url(#apexLine)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 153.9090909090909 C76.2 157.7, 94.8 173.0, 107.24137931034483 176.8181818181818 C119.7 180.6, 132.1 175.7, 144.48275862068965 176.8181818181818 C156.9 177.9, 169.3 186.1, 181.72413793103448 183.36363636363637 C194.1 180.6, 206.6 164.3, 218.9655172413793 160.45454545454544 C231.4 156.6, 243.8 157.7, 256.2068965517241 160.45454545454544 C268.6 163.2, 281.0 174.1, 293.44827586206895 176.8181818181818 C305.9 179.5, 318.3 176.8, 330.6896551724138 176.8181818181818 C343.1 176.8, 355.5 176.8, 367.9310344827586 176.8181818181818 C380.3 176.8, 392.8 177.9, 405.17241379310343 176.8181818181818 C417.6 175.7, 430.0 173.0, 442.41379310344826 170.27272727272728 C454.8 167.5, 467.2 162.1, 479.6551724137931 160.45454545454544 C492.1 158.8, 504.5 157.2, 516.8965517241379 160.45454545454544 C529.3 163.7, 541.7 176.8, 554.1379310344828 180.0909090909091 C566.6 183.4, 579.0 181.7, 591.3793103448276 180.0909090909091 C603.8 178.5, 616.2 170.8, 628.6206896551724 170.27272727272728 C641.0 169.7, 653.4 178.5, 665.8620689655172 176.8181818181818 C678.3 175.2, 690.7 173.5, 703.1034482758621 160.45454545454544 C715.5 147.4, 727.9 98.8, 740.3448275862069 98.27272727272728 C752.8 97.7, 765.2 144.6, 777.5862068965517 157.1818181818182 C790.0 169.7, 802.4 171.9, 814.8275862068965 173.54545454545456 C827.2 175.2, 839.7 164.8, 852.0689655172414 167 C864.5 169.2, 876.9 183.4, 889.3103448275862 186.63636363636363 C901.7 189.9, 914.1 186.1, 926.551724137931 186.63636363636363 C939.0 187.2, 951.4 193.2, 963.7931034482758 189.9090909090909 C976.2 186.6, 988.6 166.5, 1001.0344827586207 167 C1013.4 167.5, 1025.9 198.1, 1038.2758620689656 193.1818181818182 C1050.7 188.3, 1063.1 140.3, 1075.5172413793102 137.54545454545453 C1087.9 134.8, 1100.3 161.5, 1112.7586206896551 176.8181818181818 C1125.2 192.1, 1143.8 220.5, 1150 229.1818181818182 L 1150.0 275 L 70.0 275 Z" fill="url(#apexArea)"/>
+  <path d="M70 153.9090909090909 C76.2 157.7, 94.8 173.0, 107.24137931034483 176.8181818181818 C119.7 180.6, 132.1 175.7, 144.48275862068965 176.8181818181818 C156.9 177.9, 169.3 186.1, 181.72413793103448 183.36363636363637 C194.1 180.6, 206.6 164.3, 218.9655172413793 160.45454545454544 C231.4 156.6, 243.8 157.7, 256.2068965517241 160.45454545454544 C268.6 163.2, 281.0 174.1, 293.44827586206895 176.8181818181818 C305.9 179.5, 318.3 176.8, 330.6896551724138 176.8181818181818 C343.1 176.8, 355.5 176.8, 367.9310344827586 176.8181818181818 C380.3 176.8, 392.8 177.9, 405.17241379310343 176.8181818181818 C417.6 175.7, 430.0 173.0, 442.41379310344826 170.27272727272728 C454.8 167.5, 467.2 162.1, 479.6551724137931 160.45454545454544 C492.1 158.8, 504.5 157.2, 516.8965517241379 160.45454545454544 C529.3 163.7, 541.7 176.8, 554.1379310344828 180.0909090909091 C566.6 183.4, 579.0 181.7, 591.3793103448276 180.0909090909091 C603.8 178.5, 616.2 170.8, 628.6206896551724 170.27272727272728 C641.0 169.7, 653.4 178.5, 665.8620689655172 176.8181818181818 C678.3 175.2, 690.7 173.5, 703.1034482758621 160.45454545454544 C715.5 147.4, 727.9 98.8, 740.3448275862069 98.27272727272728 C752.8 97.7, 765.2 144.6, 777.5862068965517 157.1818181818182 C790.0 169.7, 802.4 171.9, 814.8275862068965 173.54545454545456 C827.2 175.2, 839.7 164.8, 852.0689655172414 167 C864.5 169.2, 876.9 183.4, 889.3103448275862 186.63636363636363 C901.7 189.9, 914.1 186.1, 926.551724137931 186.63636363636363 C939.0 187.2, 951.4 193.2, 963.7931034482758 189.9090909090909 C976.2 186.6, 988.6 166.5, 1001.0344827586207 167 C1013.4 167.5, 1025.9 198.1, 1038.2758620689656 193.1818181818182 C1050.7 188.3, 1063.1 140.3, 1075.5172413793102 137.54545454545453 C1087.9 134.8, 1100.3 161.5, 1112.7586206896551 176.8181818181818 C1125.2 192.1, 1143.8 220.5, 1150 229.1818181818182" fill="none" stroke="url(#apexLine)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   
-        <circle cx="70.0" cy="180.1" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
-          <title>Nov 12: 29 commits</title>
-        </circle>
-      
-        <circle cx="107.2" cy="153.9" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="70.0" cy="153.9" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 13: 37 commits</title>
         </circle>
       
-        <circle cx="144.5" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="107.2" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 14: 30 commits</title>
         </circle>
       
-        <circle cx="181.7" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="144.5" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 15: 30 commits</title>
         </circle>
       
-        <circle cx="219.0" cy="183.4" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="181.7" cy="183.4" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 16: 28 commits</title>
         </circle>
       
-        <circle cx="256.2" cy="160.5" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="219.0" cy="160.5" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 17: 35 commits</title>
         </circle>
       
-        <circle cx="293.4" cy="160.5" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="256.2" cy="160.5" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 18: 35 commits</title>
         </circle>
       
-        <circle cx="330.7" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="293.4" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 19: 30 commits</title>
         </circle>
       
-        <circle cx="367.9" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="330.7" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 20: 30 commits</title>
         </circle>
       
-        <circle cx="405.2" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="367.9" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 21: 30 commits</title>
         </circle>
       
-        <circle cx="442.4" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="405.2" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 22: 30 commits</title>
         </circle>
       
-        <circle cx="479.7" cy="170.3" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="442.4" cy="170.3" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 23: 32 commits</title>
         </circle>
       
-        <circle cx="516.9" cy="160.5" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="479.7" cy="160.5" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 24: 35 commits</title>
         </circle>
       
-        <circle cx="554.1" cy="160.5" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="516.9" cy="160.5" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 25: 35 commits</title>
         </circle>
       
-        <circle cx="591.4" cy="180.1" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="554.1" cy="180.1" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 26: 29 commits</title>
         </circle>
       
-        <circle cx="628.6" cy="180.1" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="591.4" cy="180.1" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 27: 29 commits</title>
         </circle>
       
-        <circle cx="665.9" cy="170.3" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="628.6" cy="170.3" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 28: 32 commits</title>
         </circle>
       
-        <circle cx="703.1" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="665.9" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 29: 30 commits</title>
         </circle>
       
-        <circle cx="740.3" cy="160.5" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="703.1" cy="160.5" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Nov 30: 35 commits</title>
         </circle>
       
-        <circle cx="777.6" cy="98.3" r="8" fill="#00E396" fill-opacity="0.20"/>
-        <circle cx="777.6" cy="98.3" r="5" fill="#00E396" stroke="#0d1117" stroke-width="2">
+        <circle cx="740.3" cy="98.3" r="8" fill="#00E396" fill-opacity="0.20"/>
+        <circle cx="740.3" cy="98.3" r="5" fill="#00E396" stroke="#0d1117" stroke-width="2">
           <title>Dec 1: 54 commits</title>
         </circle>
         
-        <g transform="translate(777.6, 66.3)">
+        <g transform="translate(740.3, 66.3)">
           <rect x="-46" y="-18" width="92" height="24" rx="4" fill="#1B213B" stroke="#00E396" stroke-width="1.5"/>
           <text x="0" y="-2" fill="#00E396" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">54 commits</text>
         </g>
       
-        <circle cx="814.8" cy="157.2" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="777.6" cy="157.2" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Dec 2: 36 commits</title>
         </circle>
       
-        <circle cx="852.1" cy="173.5" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="814.8" cy="173.5" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Dec 3: 31 commits</title>
         </circle>
       
-        <circle cx="889.3" cy="167.0" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="852.1" cy="167.0" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Dec 4: 33 commits</title>
         </circle>
       
-        <circle cx="926.6" cy="186.6" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="889.3" cy="186.6" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Dec 5: 27 commits</title>
         </circle>
       
-        <circle cx="963.8" cy="186.6" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="926.6" cy="186.6" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Dec 6: 27 commits</title>
         </circle>
       
-        <circle cx="1001.0" cy="189.9" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="963.8" cy="189.9" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Dec 7: 26 commits</title>
         </circle>
       
-        <circle cx="1038.3" cy="167.0" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="1001.0" cy="167.0" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Dec 8: 33 commits</title>
         </circle>
       
-        <circle cx="1075.5" cy="193.2" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+        <circle cx="1038.3" cy="193.2" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
           <title>Dec 9: 25 commits</title>
         </circle>
       
-        <circle cx="1112.8" cy="157.2" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
-          <title>Dec 10: 36 commits</title>
+        <circle cx="1075.5" cy="137.5" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+          <title>Dec 10: 42 commits</title>
         </circle>
       
-        <circle cx="1150.0" cy="239.0" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
-          <title>Dec 11: 11 commits</title>
+        <circle cx="1112.8" cy="176.8" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+          <title>Dec 11: 30 commits</title>
+        </circle>
+      
+        <circle cx="1150.0" cy="229.2" r="4.5" fill="#008FFB" stroke="#0d1117" stroke-width="2">
+          <title>Dec 12: 14 commits</title>
         </circle>
       
   <line x1="70" y1="275" x2="1150" y2="275" stroke="#21262d" stroke-width="1"/>
         <line x1="70.0" y1="275" x2="70.0" y2="281" stroke="#30363d"/>
-        <text x="70.0" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">12 Nov</text>
+        <text x="70.0" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">13 Nov</text>
       <line x1="107.2" y1="275" x2="107.2" y2="278" stroke="#21262d"/><line x1="144.5" y1="275" x2="144.5" y2="278" stroke="#21262d"/><line x1="181.7" y1="275" x2="181.7" y2="278" stroke="#21262d"/><line x1="219.0" y1="275" x2="219.0" y2="278" stroke="#21262d"/>
         <line x1="256.2" y1="275" x2="256.2" y2="281" stroke="#30363d"/>
-        <text x="256.2" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">17 Nov</text>
+        <text x="256.2" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">18 Nov</text>
       <line x1="293.4" y1="275" x2="293.4" y2="278" stroke="#21262d"/><line x1="330.7" y1="275" x2="330.7" y2="278" stroke="#21262d"/><line x1="367.9" y1="275" x2="367.9" y2="278" stroke="#21262d"/><line x1="405.2" y1="275" x2="405.2" y2="278" stroke="#21262d"/>
         <line x1="442.4" y1="275" x2="442.4" y2="281" stroke="#30363d"/>
-        <text x="442.4" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">22 Nov</text>
+        <text x="442.4" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">23 Nov</text>
       <line x1="479.7" y1="275" x2="479.7" y2="278" stroke="#21262d"/><line x1="516.9" y1="275" x2="516.9" y2="278" stroke="#21262d"/><line x1="554.1" y1="275" x2="554.1" y2="278" stroke="#21262d"/><line x1="591.4" y1="275" x2="591.4" y2="278" stroke="#21262d"/>
         <line x1="628.6" y1="275" x2="628.6" y2="281" stroke="#30363d"/>
-        <text x="628.6" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">27 Nov</text>
-      <line x1="665.9" y1="275" x2="665.9" y2="278" stroke="#21262d"/><line x1="703.1" y1="275" x2="703.1" y2="278" stroke="#21262d"/><line x1="740.3" y1="275" x2="740.3" y2="278" stroke="#21262d"/>
-        <line x1="777.6" y1="275" x2="777.6" y2="281" stroke="#30363d"/>
-        <text x="777.6" y="297" fill="#00E396" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">1 Dez</text>
-      
+        <text x="628.6" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">28 Nov</text>
+      <line x1="665.9" y1="275" x2="665.9" y2="278" stroke="#21262d"/><line x1="703.1" y1="275" x2="703.1" y2="278" stroke="#21262d"/>
+        <line x1="740.3" y1="275" x2="740.3" y2="281" stroke="#30363d"/>
+        <text x="740.3" y="297" fill="#00E396" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">1 Dez</text>
+      <line x1="777.6" y1="275" x2="777.6" y2="278" stroke="#21262d"/>
         <line x1="814.8" y1="275" x2="814.8" y2="281" stroke="#30363d"/>
-        <text x="814.8" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">2 Dez</text>
+        <text x="814.8" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">3 Dez</text>
       <line x1="852.1" y1="275" x2="852.1" y2="278" stroke="#21262d"/><line x1="889.3" y1="275" x2="889.3" y2="278" stroke="#21262d"/><line x1="926.6" y1="275" x2="926.6" y2="278" stroke="#21262d"/><line x1="963.8" y1="275" x2="963.8" y2="278" stroke="#21262d"/>
         <line x1="1001.0" y1="275" x2="1001.0" y2="281" stroke="#30363d"/>
-        <text x="1001.0" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">7 Dez</text>
+        <text x="1001.0" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">8 Dez</text>
       <line x1="1038.3" y1="275" x2="1038.3" y2="278" stroke="#21262d"/><line x1="1075.5" y1="275" x2="1075.5" y2="278" stroke="#21262d"/><line x1="1112.8" y1="275" x2="1112.8" y2="278" stroke="#21262d"/>
         <line x1="1150.0" y1="275" x2="1150.0" y2="281" stroke="#30363d"/>
-        <text x="1150.0" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">11 Dez</text>
+        <text x="1150.0" y="297" fill="#8b949e" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">12 Dez</text>
       
 </svg>
